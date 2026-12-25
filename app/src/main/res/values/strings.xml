@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Postal Shift &amp; Rotation Calendar</string>
+    <string name="app_short_name">Shift &amp; Rotation</string>
+    <string name="offline_disclaimer">Independent 100% offline scheduling utility. Not affiliated with, endorsed by, or connected to USPS or any government agency. Zero network permissions; all data remains strictly on your device.</string>
+</resources>

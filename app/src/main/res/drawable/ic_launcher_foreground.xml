@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Generic independent calendar icon with 6 rotating color dots (zero USPS marks) -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M30,32h48c3.31,0 6,2.69 6,6v38c0,3.31 -2.69,6 -6,6H30c-3.31,0 -6,-2.69 -6,-6V38C24,34.69 26.69,32 30,32z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M30,32h48c3.31,0 6,2.69 6,6v8H24v-8C24,34.69 26.69,32 30,32z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M37,26h4v10h-4zM67,26h4v10h-4z" />
+    <!-- 6 color group dots: Black, Yellow, Blue, Green, Orange, Brown -->
+    <path android:fillColor="#212121" android:pathData="M36,57m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="#F9A825" android:pathData="M54,57m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="#1565C0" android:pathData="M72,57m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="#2E7D32" android:pathData="M36,71m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="#EF6C00" android:pathData="M54,71m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="#6D4C41" android:pathData="M72,71m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+</vector>

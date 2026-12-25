@@ -1,0 +1,32 @@
+# Home directory dotfiles (when workspace root is $HOME)
+.android/
+.bash_history
+.bash_logout
+.bashrc
+.cache/
+.config/
+.dotnet/
+.gemini/
+.gradle/
+.local/
+.profile
+.ssh/
+.wget-hsts
+
+# Android / Gradle build artifacts
+*.iml
+.idea/
+.kotlin/
+local.properties
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.log
